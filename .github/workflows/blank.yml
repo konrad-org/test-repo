@@ -43,3 +43,30 @@ jobs:
         run: |
           echo Add other actions to build,
           echo test, and deploy your project.
+
+  concurrency-test-1:
+    runs-on: namespace-profile-taha-test
+    steps:
+      - name: Sleep 2 minutes
+        run: |
+          echo "start: $(date -u +%H:%M:%S)"
+          sleep 120
+          echo "end:   $(date -u +%H:%M:%S)"
+
+  concurrency-test-2:
+    runs-on: namespace-profile-taha-test
+    steps:
+      - name: Sleep 2 minutes
+        run: |
+          echo "start: $(date -u +%H:%M:%S)"
+          sleep 120
+          echo "end:   $(date -u +%H:%M:%S)"
+
+  concurrency-test-3:
+    runs-on: namespace-profile-taha-test
+    steps:
+      - name: Sleep 2 minutes
+        run: |
+          echo "start: $(date -u +%H:%M:%S)"
+          sleep 120
+          echo "end:   $(date -u +%H:%M:%S)"
